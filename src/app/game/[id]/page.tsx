@@ -2,10 +2,9 @@
 
 import { useState, useEffect, use } from "react";
 import Link from "next/link";
-import Image from "next/image";
 import { gamesData } from "@/data";
 import { Game } from "@/types";
-import { FiArrowLeft, FiStar, FiUsers, FiClock, FiShoppingCart, FiHeart, FiShare2, FiBox } from "react-icons/fi";
+import { FiArrowLeft, FiStar, FiUsers, FiClock, FiShoppingCart, FiHeart, FiShare2 } from "react-icons/fi";
 import { BsDice5Fill } from "react-icons/bs";
 
 function GameDetailSkeleton() {
@@ -75,14 +74,14 @@ export default function GamePage({ params }: GamePageProps) {
             <header className="fixed top-0 left-0 right-0 z-50 bg-slate-950/80 backdrop-blur-lg border-b border-slate-800/50">
                 <div className="max-w-7xl mx-auto px-6">
                     <nav className="flex items-center justify-between h-20">
-                        <Link href="/" className="flex items-center">
-                            <Image
-                                src="/images/logo.svg"
-                                alt="KoalIA"
-                                width={120}
-                                height={32}
-                                className="h-8 w-auto"
-                            />
+                        <Link href="/" className="flex items-center gap-3">
+                            <div className="w-10 h-10 bg-gradient-to-br from-indigo-500 to-purple-600 rounded-xl flex items-center justify-center">
+                                <BsDice5Fill className="w-5 h-5 text-white" />
+                            </div>
+                            <span className="text-xl font-bold">
+                                <span className="text-white">BoardGame</span>
+                                <span className="text-indigo-400">Vault</span>
+                            </span>
                         </Link>
                     </nav>
                 </div>
@@ -182,7 +181,7 @@ export default function GamePage({ params }: GamePageProps) {
                                             <p className="text-lg font-semibold text-white">{game.playTime.min}-{game.playTime.max} min</p>
                                         </div>
                                         <div className="p-4 bg-slate-800/50 rounded-xl border border-slate-700/50">
-                                            <FiBox className="w-6 h-6 text-emerald-400 mb-2" />
+                                            <BsDice5Fill className="w-6 h-6 text-emerald-400 mb-2" />
                                             <p className="text-sm text-slate-400">Edad minima</p>
                                             <p className="text-lg font-semibold text-white">{game.age}+ años</p>
                                         </div>

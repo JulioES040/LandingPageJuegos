@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { FiSearch, FiArrowRight, FiChevronDown } from "react-icons/fi";
+import { FiArrowRight, FiChevronDown, FiBox } from "react-icons/fi";
 import { BsDice5Fill } from "react-icons/bs";
 import { FeaturedGamesSection, SponsorsBar, PromotedGamesSection, CatalogSection, Footer } from "@/components/organisms";
 
@@ -26,9 +26,12 @@ export default function Home() {
             </div>
 
             <div className="flex items-center gap-4">
-              <button className="hidden md:block px-5 py-2.5 bg-indigo-600 hover:bg-indigo-700 text-white font-medium rounded-xl transition-colors">
+              <Link
+                href="/login"
+                className="hidden md:block px-5 py-2.5 bg-indigo-600 hover:bg-indigo-700 text-white font-medium rounded-xl transition-colors"
+              >
                 Iniciar Sesion
-              </button>
+              </Link>
             </div>
           </nav>
         </div>
@@ -43,10 +46,7 @@ export default function Home() {
         </div>
 
         <div className="relative z-10 max-w-4xl mx-auto px-6 pt-20 text-center">
-          <div className="inline-flex items-center gap-2 px-4 py-2 bg-indigo-500/10 border border-indigo-500/20 rounded-full mb-8">
-            <span className="w-2 h-2 bg-green-400 rounded-full animate-pulse" />
-            <span className="text-sm text-indigo-300">Mas de 500 juegos disponibles</span>
-          </div>
+
 
           <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold leading-tight mb-6">
             <span className="text-white">Descubre tu</span>
@@ -73,7 +73,7 @@ export default function Home() {
           <div className="flex items-center justify-center gap-8 md:gap-16">
             <div className="flex items-center gap-3">
               <div className="w-12 h-12 rounded-xl bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center">
-                <BsDice5Fill className="w-6 h-6 text-indigo-400" />
+                <FiBox className="w-6 h-6 text-indigo-400" />
               </div>
               <div className="text-left">
                 <div className="text-xl font-bold text-white">500+</div>

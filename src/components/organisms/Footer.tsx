@@ -50,7 +50,7 @@ export default function Footer() {
                         <ul className="space-y-3">
                             <li className="flex items-center gap-2 text-slate-400 text-sm">
                                 <FiMail className="w-4 h-4" />
-                                julioandreescobars@gmail.com
+                                info@boardgamevault.com
                             </li>
                             <li className="flex items-center gap-2 text-slate-400 text-sm">
                                 <FiMapPin className="w-4 h-4" />

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import { Inter } from "next/font/google"; // Esto se auto-corregirá si Inter no está, pero lo mantengo
+import { RandomGameFab } from "@/components/molecules";
 import "./globals.css";
 
 const inter = Inter({ subsets: ["latin"] });
@@ -18,6 +19,7 @@ export default function RootLayout({
     <html lang="es">
       <body className={`${inter.className} bg-slate-950 text-white antialiased`}>
         {children}
+        <RandomGameFab />
       </body>
     </html>
   );

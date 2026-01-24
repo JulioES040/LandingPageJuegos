@@ -89,7 +89,7 @@ export const gamesData: Game[] = [
         players: { min: 2, max: 2 },
         playTime: { min: 10, max: 20 },
         age: 6,
-        image: "https://images.unsplash.com/photo-1611996575749-79a3a250f948?w=600&q=80",
+        image: "/images/games/conecta4.jpg",
         inStock: true,
         publisher: "Hasbro",
         releaseYear: 1974,
