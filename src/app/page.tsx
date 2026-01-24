@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { FiSearch, FiArrowRight, FiChevronDown } from "react-icons/fi";
 import { BsDice5Fill } from "react-icons/bs";
-import { FeaturedGamesSection, SponsorsBar, PromotedGamesSection, CatalogSection } from "@/components/organisms";
+import { FeaturedGamesSection, SponsorsBar, PromotedGamesSection, CatalogSection, Footer } from "@/components/organisms";
 
 export default function Home() {
   return (
@@ -21,7 +21,7 @@ export default function Home() {
 
             <div className="hidden md:flex items-center gap-8">
               <Link href="/" className="text-slate-300 hover:text-white transition-colors">Inicio</Link>
-              <Link href="#catalog" className="text-slate-300 hover:text-white transition-colors">Catalogo</Link>
+              <Link href="#catalogo" className="text-slate-300 hover:text-white transition-colors">Catalogo</Link>
               <Link href="#categories" className="text-slate-300 hover:text-white transition-colors">Categorias</Link>
               <Link href="#about" className="text-slate-300 hover:text-white transition-colors">Nosotros</Link>
             </div>
@@ -128,6 +128,8 @@ export default function Home() {
       <FeaturedGamesSection />
 
       <CatalogSection />
+
+      <Footer />
     </div>
   );
 }
