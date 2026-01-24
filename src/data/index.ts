@@ -1,2 +1,2 @@
 export { gamesData } from "./games";
-export { sponsorsData } from "./sponsors";
+export { sponsorsData, promotedGamesIds } from "./sponsors";

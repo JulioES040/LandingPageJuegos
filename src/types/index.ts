@@ -1,3 +1,15 @@
+export type GameCategory =
+  | "strategy"
+  | "family"
+  | "party"
+  | "cooperative"
+  | "card"
+  | "adventure"
+  | "puzzle"
+  | "euro"
+  | "war"
+  | "thematic";
+
 export interface Game {
   id: string;
   name: string;
@@ -19,26 +31,14 @@ export interface Game {
   age: number;
   image: string;
   images?: string[];
-  isPromoted?: boolean;
-  isFeatured?: boolean;
   inStock: boolean;
   publisher: string;
   releaseYear: number;
   mechanics: string[];
   tags: string[];
+  isPromoted?: boolean;
+  isFeatured?: boolean;
 }
-
-export type GameCategory =
-  | "strategy"
-  | "family"
-  | "party"
-  | "cooperative"
-  | "card"
-  | "adventure"
-  | "puzzle"
-  | "war"
-  | "euro"
-  | "thematic";
 
 export interface Sponsor {
   id: string;
@@ -47,21 +47,14 @@ export interface Sponsor {
   url: string;
   type: "brand" | "game";
   description?: string;
-  featuredGame?: string;
 }
 
-export interface FilterOptions {
+export interface FilterState {
+  search: string;
   priceRange: {
     min: number;
     max: number;
   };
   rating: number;
   categories: GameCategory[];
-  search: string;
-}
-
-export interface PaginationOptions {
-  page: number;
-  limit: number;
-  total: number;
 }
