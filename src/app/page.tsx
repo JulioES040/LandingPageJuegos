@@ -1,7 +1,7 @@
 import Link from "next/link";
-import { FiSearch, FiArrowRight, FiPlay, FiChevronDown } from "react-icons/fi";
+import { FiSearch, FiArrowRight, FiChevronDown } from "react-icons/fi";
 import { BsDice5Fill } from "react-icons/bs";
-import { FeaturedGamesSection, SponsorsBar, PromotedGamesSection } from "@/components/organisms";
+import { FeaturedGamesSection, SponsorsBar, PromotedGamesSection, CatalogSection } from "@/components/organisms";
 
 export default function Home() {
   return (
@@ -64,18 +64,14 @@ export default function Home() {
             Explora nuestra coleccion curada de juegos de mesa. Desde clasicos atemporales hasta las ultimas novedades.
           </p>
 
-          <div className="flex flex-col sm:flex-row gap-4 justify-center mb-20">
+          <div className="flex justify-center mb-20">
             <Link
-              href="#catalog"
+              href="#catalogo"
               className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-700 hover:to-purple-700 text-white font-semibold rounded-xl transition-all shadow-lg shadow-indigo-500/25"
             >
               Explorar Catalogo
               <FiArrowRight className="w-5 h-5" />
             </Link>
-            <button className="inline-flex items-center justify-center gap-2 px-8 py-4 border border-slate-700 hover:border-slate-600 hover:bg-slate-800/50 text-white font-medium rounded-xl transition-colors">
-              <FiPlay className="w-5 h-5 text-indigo-400" />
-              Ver como funciona
-            </button>
           </div>
 
           <div className="flex items-center justify-center gap-8 md:gap-16">
@@ -130,6 +126,8 @@ export default function Home() {
       <PromotedGamesSection />
 
       <FeaturedGamesSection />
+
+      <CatalogSection />
     </div>
   );
 }
