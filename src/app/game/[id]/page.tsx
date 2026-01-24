@@ -2,10 +2,12 @@
 
 import { useState, useEffect, use } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { gamesData } from "@/data";
 import { Game } from "@/types";
 import { FiArrowLeft, FiStar, FiUsers, FiClock, FiShoppingCart, FiHeart, FiShare2 } from "react-icons/fi";
 import { BsDice5Fill } from "react-icons/bs";
+import { useFavorites } from "@/hooks/useFavorites";
 
 function GameDetailSkeleton() {
     return (
@@ -42,6 +44,7 @@ interface GamePageProps {
 
 export default function GamePage({ params }: GamePageProps) {
     const { id } = use(params);
+    const { isFavorite, toggleFavorite } = useFavorites();
     const [game, setGame] = useState<Game | null>(null);
     const [isLoading, setIsLoading] = useState(true);
     const [error, setError] = useState<string | null>(null);
@@ -234,8 +237,14 @@ export default function GamePage({ params }: GamePageProps) {
                                                 <FiShoppingCart className="w-5 h-5" />
                                                 {game.inStock ? "Agregar al carrito" : "Sin stock"}
                                             </button>
-                                            <button className="p-4 bg-slate-700/50 hover:bg-slate-700 text-white rounded-xl transition-colors">
-                                                <FiHeart className="w-5 h-5" />
+                                            <button
+                                                onClick={() => toggleFavorite(game.id)}
+                                                className={`p-4 rounded-xl transition-colors ${isFavorite(game.id)
+                                                        ? "bg-red-500/10 text-red-500 hover:bg-red-500/20"
+                                                        : "bg-slate-700/50 text-white hover:bg-slate-700"
+                                                    }`}
+                                            >
+                                                <FiHeart className={`w-5 h-5 ${isFavorite(game.id) ? "fill-current" : ""}`} />
                                             </button>
                                             <button className="p-4 bg-slate-700/50 hover:bg-slate-700 text-white rounded-xl transition-colors">
                                                 <FiShare2 className="w-5 h-5" />

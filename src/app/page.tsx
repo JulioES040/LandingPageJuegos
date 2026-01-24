@@ -22,6 +22,7 @@ export default function Home() {
             <div className="hidden md:flex items-center gap-8">
               <Link href="/" className="text-slate-300 hover:text-white transition-colors">Inicio</Link>
               <Link href="#catalogo" className="text-slate-300 hover:text-white transition-colors">Catalogo</Link>
+              <Link href="/favoritos" className="text-slate-300 hover:text-white transition-colors">Favoritos</Link>
               <Link href="/nosotros" className="text-slate-300 hover:text-white transition-colors">Nosotros</Link>
             </div>
 
@@ -57,7 +58,7 @@ export default function Home() {
           </h1>
 
           <p className="text-xl text-slate-400 leading-relaxed mb-10 max-w-2xl mx-auto">
-            Explora nuestra coleccion curada de juegos de mesa. Desde clasicos atemporales hasta las ultimas novedades.
+            Explora nuestra coleccion de juegos de mesa. Desde clasicos atemporales hasta las ultimas novedades.
           </p>
 
           <div className="flex justify-center mb-20">
