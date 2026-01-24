@@ -22,14 +22,10 @@ export default function Home() {
             <div className="hidden md:flex items-center gap-8">
               <Link href="/" className="text-slate-300 hover:text-white transition-colors">Inicio</Link>
               <Link href="#catalogo" className="text-slate-300 hover:text-white transition-colors">Catalogo</Link>
-              <Link href="#categories" className="text-slate-300 hover:text-white transition-colors">Categorias</Link>
-              <Link href="#about" className="text-slate-300 hover:text-white transition-colors">Nosotros</Link>
+              <Link href="/nosotros" className="text-slate-300 hover:text-white transition-colors">Nosotros</Link>
             </div>
 
             <div className="flex items-center gap-4">
-              <button className="p-2 text-slate-400 hover:text-white transition-colors">
-                <FiSearch className="w-5 h-5" />
-              </button>
               <button className="hidden md:block px-5 py-2.5 bg-indigo-600 hover:bg-indigo-700 text-white font-medium rounded-xl transition-colors">
                 Iniciar Sesion
               </button>

@@ -29,7 +29,6 @@ export default function Footer() {
                         <ul className="space-y-2">
                             <li><span className="text-slate-400 text-sm cursor-default">Inicio</span></li>
                             <li><span className="text-slate-400 text-sm cursor-default">Catalogo</span></li>
-                            <li><span className="text-slate-400 text-sm cursor-default">Categorias</span></li>
                             <li><span className="text-slate-400 text-sm cursor-default">Ofertas</span></li>
                         </ul>
                     </div>
